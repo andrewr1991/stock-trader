@@ -1,13 +1,13 @@
 # Champion bot vs SPY (paper account)
 
-_Last updated: 2026-12-11 09:49 UTC · live for 184 days · equity $88,779_
+_Last updated: 2026-12-12 10:13 UTC · live for 185 days · equity $89,948_
 
 | Metric | champion | SPY |
 |---|---|---|
-| Total return | -11.33% | -2.53% |
-| Excess vs SPY | -8.80% | — |
+| Total return | -10.16% | -2.28% |
+| Excess vs SPY | -7.88% | — |
 | Max drawdown | -17.48% | — |
-| Sharpe (since inception) | -0.90 | — |
+| Sharpe (since inception) | -0.78 | — |
 
 ![champion vs SPY](performance.png)
 

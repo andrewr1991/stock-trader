@@ -1,13 +1,13 @@
 # Challenger bot vs SPY (paper account)
 
-_Last updated: 2026-12-18 23:02 UTC · live for 178 days · equity $97,218_
+_Last updated: 2026-12-22 01:49 UTC · live for 182 days · equity $96,767_
 
 | Metric | challenger | SPY |
 |---|---|---|
-| Total return | -2.78% | -1.72% |
-| Excess vs SPY | -1.06% | — |
+| Total return | -3.23% | -0.27% |
+| Excess vs SPY | -2.96% | — |
 | Max drawdown | -11.75% | — |
-| Sharpe (since inception) | -0.25 | — |
+| Sharpe (since inception) | -0.31 | — |
 
 ![challenger vs SPY](performance_challenger.png)
 

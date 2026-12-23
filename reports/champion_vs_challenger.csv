@@ -1,9 +1,9 @@
 Metric,Champion (momentum),Challenger (multi-sleeve),SPY buy & hold
 CAGR,0.152952,0.106594,0.080680
 Annual return,0.155670,0.107737,0.096191
-Sharpe,0.955288,0.950808,0.498938
-Sortino,1.118465,1.110301,0.635377
-Volatility,0.162956,0.113311,0.192791
-Max drawdown,-0.280501,-0.190558,-0.551894
+Sharpe,0.955289,0.950809,0.498938
+Sortino,1.118465,1.110302,0.635377
+Volatility,0.162956,0.113311,0.192790
+Max drawdown,-0.280500,-0.190558,-0.551894
 Win rate (monthly),0.563467,0.551084,0.631579
-Annual turnover,5.305000,6.302848,nan
+Annual turnover,5.305000,6.302845,nan

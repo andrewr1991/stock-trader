@@ -1,13 +1,13 @@
 # Multiasset bot vs SPY (paper account)
 
-_Last updated: 2026-12-30 00:56 UTC · live for 186 days · equity $97,399_
+_Last updated: 2026-12-31 00:38 UTC · live for 187 days · equity $97,091_
 
 | Metric | multiasset | SPY |
 |---|---|---|
-| Total return | -2.60% | +1.58% |
-| Excess vs SPY | -4.18% | — |
+| Total return | -2.91% | +0.66% |
+| Excess vs SPY | -3.57% | — |
 | Max drawdown | -6.05% | — |
-| Sharpe (since inception) | -0.64 | — |
+| Sharpe (since inception) | -0.72 | — |
 
 ![multiasset vs SPY](performance_multiasset.png)
 
